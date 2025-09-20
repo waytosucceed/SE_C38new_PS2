@@ -1,0 +1,231 @@
+{
+  "heading": "Nets",
+  "topics": [
+    {
+      "heading": "Nets",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "If the given solid is unfolded into a 2D shape, which of the following would it look like?<br><img width='40%' src='./assests/images/question/11.png'>",
+          "options": [
+            { "image": "./assests/images/option/1.png" },
+            { "image": "./assests/images/option/2.png" },
+            { "image": "./assests/images/option/3.png" },
+            { "image": "./assests/images/option/4.png" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 2,
+          "question": "Identify the correct unfolded pattern of the given 3D shape.<br><img width='40%' src='./assests/images/question/12.png'>",
+          "options": [
+            { "image": "./assests/images/option/5.png" },
+            { "image": "./assests/images/option/6.png" },
+            { "image": "./assests/images/option/7.png" },
+            { "image": "./assests/images/option/8.png" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 3,
+          "question": "Which of the following forms a net for the cube?<br><img width='40%' src='./assests/images/question/13.png'>",
+          "options": [
+            { "text": "3" },
+            { "text": "2 and 3" },
+            { "text": "2, 3 and 4" },
+            { "text": "1, 2, 3 and 4" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 4,
+          "question": "If the given solid is unfolded into a 2D shape, which of the following would it look like?<br><img width='40%' src='./assests/images/question/14.png'>",
+          "options": [
+            { "image": "./assests/images/option/9.png" },
+            { "image": "./assests/images/option/10.png" },
+            { "image": "./assests/images/option/11.png" },
+            { "image": "./assests/images/option/12.png" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 5,
+          "question": "What will the front view of the given 3D shape look like?<br><img width='40%' src='./assests/images/question/15.png'>",
+          "options": [
+            { "image": "./assests/images/option/13.png" },
+            { "image": "./assests/images/option/14.png" },
+            { "image": "./assests/images/option/15.png" },
+            { "image": "./assests/images/option/16.png" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 6,
+          "question": "What is the top view of the given 3D shape?<br><img width='40%' src='./assests/images/question/16.png'>",
+          "options": [
+            { "image": "./assests/images/option/17.png" },
+            { "image": "./assests/images/option/18.png" },
+            { "image": "./assests/images/option/19.png" },
+            { "image": "./assests/images/option/20.png" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 7,
+          "question": "What will be the 2D representation of the given 3D shape when viewed from above?<br><img width='40%' src='./assests/images/question/17.png'>",
+          "options": [
+            { "image": "./assests/images/option/21.png" },
+            { "image": "./assests/images/option/22.png" },
+            { "image": "./assests/images/option/23.png" },
+            { "image": "./assests/images/option/24.png" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "Which of the following shows the front view of the given 3D object?<br><img width='40%' src='./assests/images/question/18.png'>",
+          "options": [
+            { "image": "./assests/images/option/25.png" },
+            { "image": "./assests/images/option/26.png" },
+            { "image": "./assests/images/option/27.png" },
+            { "image": "./assests/images/option/28.png" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 9,
+          "question": "What will be the 2D representation of the given 3D shape when viewed from above?<br><img width='40%' src='./assests/images/question/19.png'>",
+          "options": [
+            { "image": "./assests/images/option/29.png" },
+            { "image": "./assests/images/option/30.png" },
+            { "image": "./assests/images/option/31.png" },
+            { "image": "./assests/images/option/32.png" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 10,
+          "question": "Identify the correct side view of the given shape.<br><img width='40%' src='./assests/images/question/20.png'>",
+          "options": [
+            { "image": "./assests/images/option/33.png" },
+            { "image": "./assests/images/option/34.png" },
+            { "image": "./assests/images/option/35.png" },
+            { "image": "./assests/images/option/36.png" }
+          ],
+          "answer": 2
+        },
+        {
+    "questionNo": 11,
+    "question": "A toy maker builds a large cube using tiny wooden blocks. He then dips the cube so that two adjacent faces of the large cube are coated with golden paint.<br><img width='25%' src='./assests/images/question/21.png'><br>After taking the cube apart into the small blocks, how many of the smaller blocks have exactly two faces painted?",
+    "options": [
+      { "text": "10" },
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "A toy company builds a display cube from tiny identical wooden cubes.<br><img width='25%' src='./assests/images/question/22.png'><br> The assembled display is dipped once into glossy varnish so that the outside faces of the big cube get coated. After drying, they disassemble it. How many small-cube faces did not get varnished?",
+    "options": [
+      { "text": "462" },
+      { "text": "578" },
+      { "text": "588" },
+      { "text": "600" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Liam builds a solid cube using small identical cubes.<br><img width='25%' src='./assests/images/question/23.png'><br> Later, to create a fancy design, he removes all of the 8 corner cubes so that every visible side looks like a plus sign. How many extra exposed faces are in his fancy design?",
+    "options": [
+      { "text": "0" },
+      { "text": "9" },
+      { "text": "16" },
+      { "text": "24" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "An architect builds a small model of a row of townhouses using identical 1-unit building blocks. The model is solid (no hollow blocks). The model’s views are shown.<br><img width='40%' src='./assests/images/question/24.png'><br>If the model is solid, how many unit blocks are used?",
+    "options": [
+      { "text": "24" },
+      { "text": "18" },
+      { "text": "12" },
+      { "text": "6" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Can the following be a net for a standard dice?<br><img width='40%' src='./assests/images/question/25.png'><br>(Hint: The sum of the opposite faces of a die is 7)",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Can’t tell" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "A baker makes a large sugar cube using tiny cube-shaped sugar blocks. He then dips the cube so that two adjacent faces of the large cube are coated with chocolate glaze.<br><img width='40%' src='./assests/images/question/26.png'><br>After taking the cube apart into the small sugar cubes, how many of the smaller cubes have exactly two faces coated?",
+    "options": [
+      { "text": "16" },
+      { "text": "14" },
+      { "text": "10" },
+      { "text": "8" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "A museum designer builds a big display cube using tiny glass cubes.<br><img width='30%' src='./assests/images/question/27.png'><br> The large cube is dipped into polish so that its outer surfaces shine. Later, it is taken apart. How many small-cube faces did not get polished?",
+    "options": [
+      { "text": "108" },
+      { "text": "100" },
+      { "text": "98" },
+      { "text": "90" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "A chocolate shop builds a giant chocolate cube using small identical chocolate cubes. Two chocolates are removed so that each side of the big cube looks like the new design.<br><img width='25%' src='./assests/images/question/28.png'><br>What is the change in the number of exposed faces between the original cube and the modified cube?",
+    "options": [
+      { "text": "3" },
+      { "text": "6" },
+      { "text": "9" },
+      { "text": "No change" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "A city planner makes a small 3D model of townhouses using identical wooden blocks. The model is solid (no hollow blocks). The front, side, and top views of the design are given.<br><br>If the model is solid, how many unit blocks are used?<br><img width='40%' src='./assests/images/question/29.png'>",
+    "options": [
+      { "text": "14" },
+      { "text": "12" },
+      { "text": "10" },
+      { "text": "7" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Can the following be a net for a standard dice?<br><img width='40%' src='./assests/images/question/30.png'><br>(Hint: The sum of the opposite faces of a die is 7)",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "Can’t tell" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  }
+      ]
+
+    }
+  ]
+}
